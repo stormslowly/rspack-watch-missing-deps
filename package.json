@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev:rspack": "pnpm --filter rslib run build && pnpm --filter rspack run dev",
+    "dev:webpack": "pnpm --filter rslib run build && pnpm --filter rspack run dev:webpack",
     "dev:rslib": "pnpm --filter rslib run build --watch"
   },
   "keywords": [],
