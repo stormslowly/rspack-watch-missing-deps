@@ -1,0 +1,14 @@
+{
+  "name": "rspack-watch-missing-deps",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:rspack": "pnpm --filter rslib run build && pnpm --filter rspack run dev",
+    "dev:rslib": "pnpm --filter rslib run build --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1"
+}
