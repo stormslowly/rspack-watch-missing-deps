@@ -1,6 +1,6 @@
 import "./index.css";
-import * as A from "rslib";
-console.log("A: ", A);
+import { Counter } from "rslib";
+console.log("Counter: ", Counter);
 
 document.querySelector("#root").innerHTML = `
 <div class="content">
