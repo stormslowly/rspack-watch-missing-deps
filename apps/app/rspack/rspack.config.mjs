@@ -43,8 +43,10 @@ export default defineConfig({
   },
   experiments: {
     css: true,
+    nativeWatcher: false,
   },
   watchOptions: {
     ignored: [],
+    followSymlinks: true,
   },
 });
